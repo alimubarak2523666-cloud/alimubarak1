@@ -9,7 +9,8 @@ const config: CapacitorConfig = {
   // Bundled fallback shown only if the remote site can't be reached.
   webDir: 'mobile/www',
   server: {
-    url: 'https://alimubarak1.com',
+    // "/" redirects to the THE EDIT store preview, so open the portfolio directly.
+    url: 'https://alimubarak1.com/en',
     errorPath: 'index.html'
   },
   ios: {

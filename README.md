@@ -66,11 +66,13 @@ Drop these files into `/public/` before the live build will look complete:
 ## iOS app (Capacitor)
 
 The `ios/` folder is a native Xcode project that wraps the live site
-(`https://alimubarak1.com`) in a WebView. The site needs middleware and
+(`https://alimubarak1.com/en`) in a WebView. It opens `/en` because `/`
+currently redirects to the THE EDIT store preview. The site needs middleware and
 Netlify functions, so it is loaded remotely rather than bundled.
 `mobile/www/index.html` is the offline fallback page.
 
-On a Mac with Xcode installed:
+On a Mac with Xcode and Node.js 22 or newer installed (the Capacitor 8 CLI
+needs Node 22):
 
 ```bash
 npm install
